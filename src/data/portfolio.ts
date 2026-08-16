@@ -230,7 +230,7 @@ export const portfolio = {
       tags: ['AI', 'Web', 'React', 'Gemini'],
       featured: true,
       tier: 'featured',
-      demo: '',
+      demo: 'https://smartwardrobe-109798449558.asia-southeast1.run.app/',
       image: asset('assets/projects/smartwardrobe.png'),
       highlights: [
         'Digital wardrobe for organizing clothing',
