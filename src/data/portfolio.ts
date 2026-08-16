@@ -106,7 +106,7 @@ export const portfolio = {
       tags: ['Full Stack', 'Sports', 'Next.js', 'PostgreSQL', 'AI/API'],
       featured: true,
       tier: 'featured',
-      demo: '',
+      demo: 'https://sports-tracker-new.vercel.app/',
       image: asset('assets/projects/sports-tracker.png'),
       highlights: [
         'Live football scores and live cricket scores',
@@ -169,7 +169,7 @@ export const portfolio = {
       tags: ['Full Stack', 'Real-time', 'PWA', 'React', 'Socket.IO'],
       featured: true,
       tier: 'featured',
-      demo: '',
+      demo: 'https://emonopoly.onrender.com',
       image: asset('assets/projects/emonopoly.png'),
       highlights: [
         'Create or join a game with 6-character codes',
@@ -281,7 +281,7 @@ export const portfolio = {
       tags: ['AI', 'Next.js', 'Retrieval'],
       featured: true,
       tier: 'featured',
-      demo: '',
+      demo: 'https://huda-lovat.vercel.app/',
       image: asset('assets/projects/huda.png'),
       highlights: [
         'Mood selection and free-text situation description',
@@ -330,7 +330,7 @@ export const portfolio = {
       tags: ['PWA', 'Web', 'JavaScript'],
       featured: false,
       tier: 'supporting',
-      demo: '',
+      demo: 'https://expense-tracker-adilwebdev.vercel.app/',
       image: asset('assets/projects/expense-tracker.png'),
       highlights: [
         'Mobile-first, touch-friendly interface',
