@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+
+    <title>MD Adil — Computer Science &amp; Business Systems Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of MD Adil, a Computer Science and Business Systems undergraduate building modern web applications and AI-powered products."
+    />
+    <meta name="author" content="MD Adil" />
+    <link rel="canonical" href="https://mdadil47.github.io/Portfolio/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mdadil47.github.io/Portfolio/" />
+    <meta property="og:title" content="MD Adil — Computer Science &amp; Business Systems Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of MD Adil, a Computer Science and Business Systems undergraduate building modern web applications and AI-powered products."
+    />
+    <meta property="og:image" content="https://mdadil47.github.io/Portfolio/assets/og-image.png" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MD Adil — Computer Science &amp; Business Systems Developer" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of MD Adil, a Computer Science and Business Systems undergraduate building modern web applications and AI-powered products."
+    />
+    <meta name="twitter:image" content="https://mdadil47.github.io/Portfolio/assets/og-image.png" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash: set .dark before React mounts -->
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme')
+          var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: light)').matches ? false : true
+          if (dark) document.documentElement.classList.add('dark')
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+        } catch (e) {}
+      })()
+    </script>
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "MD Adil",
+        "jobTitle": "Computer Science and Business Systems Undergraduate",
+        "url": "https://mdadil47.github.io/Portfolio/",
+        "email": "mailto:mdadil01120@gmail.com",
+        "telephone": "+91-7908768535",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Chennai",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/mdadil47",
+          "https://linkedin.com/in/md-adil-959b88292"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
