@@ -20,11 +20,7 @@ Place screenshots at:
 
 ```
 public/assets/projects/sports-tracker.png
-public/assets/projects/emonopoly.png
-public/assets/projects/smartwardrobe.png
-public/assets/projects/huda.png
 public/assets/projects/expense-tracker.png
-public/assets/projects/offchat.png
 public/assets/projects/lucky-draw.png
 public/assets/projects/web-calculator.png
 public/assets/projects/c-language.png
